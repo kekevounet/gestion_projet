@@ -36,7 +36,7 @@ export default function AjoutProjets({ projets, setProjets, id, setId }) {
 
   // Affichage
   return (
-    <div className={`w-full h-full overflow-hidden bg-base-200 p-3 ${theme === 'light' ? 'bg-base-200' : 'bg-base-900'}`}>
+    <div className={`w-full h-full overflow-hidden bg-base-200 lg:p-3 ${theme === 'light' ? 'bg-base-200' : 'bg-base-900'}`}>
 
       {/* Bouton retour ? */}
       <div className="w-full h-[10%] bg-base-800 rounded-3xl flex justify-between items-center relative overflow-hidden p-3">
